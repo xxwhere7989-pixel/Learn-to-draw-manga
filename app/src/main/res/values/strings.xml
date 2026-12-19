@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">مانجا سينسي</string>
+    <string name="nav_home">الاستوديو</string>
+    <string name="nav_lessons">الدروس</string>
+    <string name="nav_critique">المصحّح</string>
+    <string name="nav_sensei">السينسي</string>
+    <string name="nav_profile">ملفي</string>
+    <string name="ai_demo_notice">وضع المعاينة التجريبي: يتطلب ربط Gemini المباشر تفعيل Firebase. النتائج الحالية نماذج تعليمية توضيحية.</string>
+    <string name="sensei_avatar_desc">صورة المعلّم سينسي رين</string>
+    <string name="hero_banner_desc">مكتب رسّام مانجا ياباني بأدوات التحبير</string>
+    <string name="upload_drawing_desc">ارفع صورة رسمتك للتقييم</string>
+    <string name="mic_input_desc">تحدّث بالصوت إلى السينسي</string>
+    <string name="tts_play_desc">استمع للشرح بصوت السينسي</string>
+    <string name="tts_stop_desc">إيقاف الصوت</string>
+    <string name="back_desc">رجوع</string>
+</resources>

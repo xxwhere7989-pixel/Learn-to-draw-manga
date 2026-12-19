@@ -1,0 +1,6 @@
+{
+  "name": "مانجا سينسي",
+  "description": "أكاديمية تفاعلية لتعلّم رسم المانجا من الصفر للاحتراف مع دروس شاملة، مدرّب يتحدث بالصوت، وتصحيح ذكي للرسومات بالذكاء الاصطناعي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
